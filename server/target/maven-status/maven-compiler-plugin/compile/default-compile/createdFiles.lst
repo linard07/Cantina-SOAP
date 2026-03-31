@@ -1,0 +1,4 @@
+br\fiap\cantina\CantinaApplication.class
+br\fiap\cantina\config\WebServiceConfig.class
+br\fiap\cantina\ListarProdutosResponse.class
+br\fiap\cantina\CantinaEndpoint.class
